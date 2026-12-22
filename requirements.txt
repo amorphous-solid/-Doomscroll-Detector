@@ -1,0 +1,9 @@
+# Already installed in venv (listed for reference)
+opencv-python>=4.7.0
+numpy>=1.23.0
+
+# App dependencies
+ultralytics>=8.0.0
+mediapipe>=0.10.0
+streamlit>=1.32.0
+pygame-ce>=2.5.0
